@@ -2,6 +2,8 @@
   "name": "brevia-app",
   "private": true,
   "version": "0.11.1",
+  "license": "MIT",
+  "author": "Atlas S.r.l.",
   "scripts": {
     "build": "nuxt build",
     "dev": "nuxt dev",
